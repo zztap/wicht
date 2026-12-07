@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-07-大陆访问_Cloudflare_自建站太慢？免费两步接上智能调度，实测均值_3.",
+    "title": "大陆访问 Cloudflare 自建站太慢？免费两步接上智能调度，实测均值 3.672s → 0.534s",
+    "author": "纯棉的短裤",
+    "category": "AI学习",
+    "publishDate": "2026/12/7 06:02:00",
+    "createdAt": "2026-12-07T02:37:58.173Z",
+    "summary": "⬆️视频教程⬆️用过 Cloudflare 的朋友，多半被同一件事卡过。站点打得开，速度上不去，海外访客秒开，大陆访客转圈。我的评论站一直挂在 Cloudflare 免费版上。这次我把它当试验品，完整跑了一遍「给大陆访客接快路」，从接入、调度、前后测速，到最后原样退场。这篇文章按我真实点击的顺序写，每一步都有截图，数字...",
+    "path": "articles/2026-12-07-大陆访问_Cloudflare_自建站太慢？免费两步接上智能调度，实测均值_3./index.md",
+    "htmlPath": "articles/2026-12-07-大陆访问_Cloudflare_自建站太慢？免费两步接上智能调度，实测均值_3./index.html",
+    "hasHtml": true,
+    "imagesCount": 28,
+    "storage": "github",
+    "githubRepo": "zztap/wicht"
+  },
+  {
     "id": "2026-11-23-WiFi_Calling_保号神器：高通410随身WiFi_搭开源_VoCat，",
     "title": "WiFi Calling 保号神器：高通410随身WiFi 搭开源 VoCat，VOXI/Lebara 一键切卡 + 短信实时推 TG",
     "author": "Today羊毛",
