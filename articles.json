@@ -1,5 +1,20 @@
 [
   {
+    "id": "2026-12-09-夯炸了！这个开源工具让_IPTV_机顶盒不再是唯一选择：无双_IPTV_从接线到",
+    "title": "夯炸了！这个开源工具让 IPTV 机顶盒不再是唯一选择：无双 IPTV 从接线到播放，一次看懂",
+    "author": "人间一日闲",
+    "category": "AI学习",
+    "publishDate": "2026/11/27 19:13:00",
+    "createdAt": "2026-12-09T00:34:48.145Z",
+    "summary": "家里开通了运营商 IPTV，平时看电视是不是基本离不开那个机顶盒？最近看到一个开源项目：无双 IPTV 抓源工具。它不是普通播放器或直播内容网站，而是一款 Windows 端 IPTV 组播抓取、频道验证和 M3U 生成工具。项目把接线向导、抓包分析、频道验证、M3U 导出，以及可选的组播转 HTTP 服务整合到一个界...",
+    "path": "articles/2026-12-09-夯炸了！这个开源工具让_IPTV_机顶盒不再是唯一选择：无双_IPTV_从接线到/index.md",
+    "htmlPath": "articles/2026-12-09-夯炸了！这个开源工具让_IPTV_机顶盒不再是唯一选择：无双_IPTV_从接线到/index.html",
+    "hasHtml": true,
+    "imagesCount": 6,
+    "storage": "github",
+    "githubRepo": "zztap/wicht"
+  },
+  {
     "id": "2026-12-07-大陆访问_Cloudflare_自建站太慢？免费两步接上智能调度，实测均值_3.",
     "title": "大陆访问 Cloudflare 自建站太慢？免费两步接上智能调度，实测均值 3.672s → 0.534s",
     "author": "纯棉的短裤",
